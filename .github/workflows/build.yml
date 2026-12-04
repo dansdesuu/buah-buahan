@@ -20,7 +20,7 @@ jobs:
 
       - name: Compile C++
         shell: msys2 {0}
-        run: g++ buah.cpp -o buah.exe
+        run: g++ -static -static-libgcc -static-libstdc++ main.cpp -o Cashier.exe
 
       - name: Upload EXE
         uses: actions/upload-artifact@v4
